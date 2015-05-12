@@ -1,0 +1,1 @@
+For general information visit the [Lawnch Wiki](https://github.com/Dutil-org/Lawnch-Wiki/wiki) or our [Project Website](http://lawnch.org)
